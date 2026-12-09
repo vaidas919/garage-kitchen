@@ -18,9 +18,10 @@ Potato varieties, sizes, age and storage change the result. A recipe that works 
 Timings are for the Samsung MC28H5015AK at 900 W. Other microwaves, and even other bowls, will differ.
 - Readers running it on other kit can report results through issues.
 
-## Eating is subjective
-"Cooked" can be measured with a fork; "nice to eat" can't. The first release was cooked correctly but too dry to enjoy.
-- Each run records two verdicts: **cooked** (objective) and **eatable** (honest opinion).
+## Taste versus defects
+Taste isn't random. There's a broadly accepted median, and the outliers usually have explanations: cultures shaped by an oversupply of something, such as spice, or by a shortage that forced them to adapt. Given the resources, people across the world tend to reach for the same well-developed dishes. So taste is judged against that median, and any outlier is explained by its context (culture, availability, budget) rather than accepted as "just preference". Texture defects are simpler: dry, raw, mushy, burnt or soggy food is unpleasant for anyone, and those are bugs.
+- Each run records **cooked** (fork test), **defects** (dry, raw, mushy and so on, each a bug to fix) and **taste** (judged against the median, with context for any outlier).
+- The first release was cooked correctly but dry. That's a defect, not a matter of taste.
 
 ## Energy isn't metered yet
 The kWh figures are estimates from rated draw and time. A plug-in energy meter would make them real.
