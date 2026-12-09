@@ -5,6 +5,7 @@
 - Confirmed: 735 g cooks in 12 min at 900 W as two 6 min runs, each followed by a 5 min stand. The raw check after the first run was too early, not a timing bug.
 - Added: optional seasoning (olive oil after cooking, no salt in the cook).
 - Moved: safety notes to SAFETY.md.
+- Known issue: the result is too dry to eat on its own (floury potatoes, no added water); it needed mayo. Next run to test: a waxy variety, 2 tbsp water in the bowl, or a wet topping such as sour cream or kefir.
 
 ## v1.0 — 2026-12-09
 - First run on the factory programme: Healthy Cooking 2-3, potatoes halved, skins on, glass bowl with lid.

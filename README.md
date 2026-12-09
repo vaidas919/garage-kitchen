@@ -23,7 +23,7 @@ This isn't a recipe collection. It's about eating enough, not wasting energy or 
 - `kit/` holds one file per appliance: specs, quirks and known issues.
 - `recipes/<name>/` has one file per method (`microwave.md`, `hob.md`) plus a `CHANGELOG.md` summary.
 - `runs/` holds one file per cook, with the full log: settings, times, pauses, hood and verdict.
-- `SAFETY.md` and `ENERGY.md` are shared across everything.
+- `SAFETY.md`, `ENERGY.md` and `CHALLENGES.md` are shared across everything.
 - `main` holds only what works. Experiments, such as a new appliance, live on `feature/*` branches until they're proven.
 - Releases are tagged `<recipe>-vX.Y`.
 - Fork it, run it on your own microwave, and open an issue with your results.
