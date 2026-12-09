@@ -22,6 +22,6 @@ The programme stops at 550 g. For bigger batches:
 
 ## Seasoning (optional)
 
-There's no salt in the cook. It can't get through the skins anyway, so season after cooking, to taste: a drizzle of olive oil on the cut side, plus a pinch of salt and dill if you like.
+There's no salt in the cook. It can't get through the skins anyway, so season after cooking, to taste: a drizzle of olive oil on the cut side, plus a pinch of salt and dill if you like. Then leave them with the lid off for a few minutes, so the steam escapes and the skins don't go soggy.
 
 Safety: see [SAFETY.md](../../SAFETY.md). Energy figures: see [ENERGY.md](../../ENERGY.md).
