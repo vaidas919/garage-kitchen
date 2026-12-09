@@ -1,0 +1,8 @@
+.DS_Store
+# Photos live on 42moto, not in this repo
+*.HEIC
+*.heic
+*.jpg
+*.jpeg
+*.png
+*.webp
