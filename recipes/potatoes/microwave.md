@@ -11,14 +11,14 @@
 
 **Energy:** about 0.25 kWh, against about 1.5 kWh for an hour in a full-size oven.
 
-## Over 550 g (manual) — under test
+## Over 550 g (manual) — tested with 735 g
 
 The programme stops at 550 g. For bigger batches:
 
 1. Put the washed halves in the bowl, skins on, with the lid closed. No added water is needed, because the wet skins provide the steam.
-2. Microwave at **900 W for 6 minutes**. Then stop the oven and let it stand for up to 5 minutes with the door shut, until the bowl and lid are cool enough to handle. The potatoes keep cooking in the trapped steam. Then open the door (the timer pauses), lift the lid from the far side with a cloth or glove, let the first steam clear, then turn the pieces with a spoon or tongs so the bottom ones come up. Close the lid and run another **6 minutes at 900 W**. Under test: 735 g was still raw after the first 6 minutes, so expect about 15–18 minutes in total.
-3. Let it stand for 5 minutes again, then fork a piece from the bottom. If it's still firm, add 2 minutes at 900 W and check again.
-4. **Rest for 5 minutes with the lid closed.** Don't skip this: the heat moves into the centres and finishes them, and the steam condenses in the bowl instead of in the kitchen.
+2. Microwave at **900 W for 6 minutes**. Then stop the oven and let it stand for up to 5 minutes with the door shut, until the bowl and lid are cool enough to handle. The potatoes keep cooking in the trapped steam. Then open the door (the timer pauses), lift the lid from the far side with a cloth or glove, let the first steam clear, then turn the pieces with a spoon or tongs so the bottom ones come up. Close the lid and run another **6 minutes at 900 W**. Don't worry if they're still raw at the turn: the stands finish them.
+3. Let it stand for 5 minutes again with the door shut, then fork a piece from the bottom. It should be cooked through; if not, add 2 minutes at 900 W.
+4. **The stands are part of the cook.** Don't skip them: Don't skip this: the heat moves into the centres and finishes them, and the steam condenses in the bowl instead of in the kitchen.
 
 ## Seasoning (optional)
 

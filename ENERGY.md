@@ -5,7 +5,7 @@ Figures are estimated from the appliance's rated draw and the run time. They are
 | Job | Kit | Estimate |
 |---|---|---|
 | Potatoes, ≤550 g, programme | Microwave, 1400 W | about 0.25 kWh |
-| Potatoes, 735 g, manual (under test) | Microwave, 1400 W, about 15–18 min | about 0.35–0.42 kWh |
+| Potatoes, 735 g, manual (tested) | Microwave, 1400 W, 12 min plus two 5 min stands | about 0.28 kWh |
 | Potatoes, baked for 1 h | Full-size oven | about 1.5 kWh |
 
 ## Rules of thumb
