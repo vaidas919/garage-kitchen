@@ -2,6 +2,8 @@
 
 **Living well on basic kit.** Real portions, measured energy, honest changelogs.
 
+📖 Write-ups and photos: **[garage.42moto.com/publications/garage-kitchen](https://garage.42moto.com/publications/garage-kitchen/)**
+
 This isn't a recipe collection. It's about eating enough, not wasting energy or money, not ending the evening hungry and restless, and keeping things simple enough to actually do. Every recipe is a component, every cook is a release, and every failure gets logged.
 
 ## Design constraints
@@ -28,4 +30,4 @@ This isn't a recipe collection. It's about eating enough, not wasting energy or 
 - Releases are tagged `<recipe>-vX.Y`.
 - Fork it, run it on your own microwave, and open an issue with your results.
 
-Photos and write-ups live on 42moto, in the Garage Kitchen section. This repo holds text only.
+Photos and write-ups live on 42moto: [Garage Kitchen publications](https://garage.42moto.com/publications/garage-kitchen/). This repo holds text only.
