@@ -8,6 +8,9 @@ Digital kitchen scales with a tare button. Not everyone has scales, but programm
 3. Add the food. Now the display shows only the food's weight.
 4. Weigh after washing and trimming. That's the weight the programme and the recipe mean.
 
+## Weighing dish
+Weigh in a separate dish, then tip the food into the cooking bowl. Taring the cooking bowl works, but that bowl then goes in the oven and gets washed, so a second dish keeps the scales away from it.
+
 ## Checks
 - **The scales drift.** If the display isn't 0 with nothing on them, switch off and on again before weighing.
 - **Use a flat, dry surface.** A tilted or wet worktop gives wrong readings.
