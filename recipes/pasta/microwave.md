@@ -1,21 +1,25 @@
 # Pasta — microwave method
 
-**Kit:** [Samsung MC28H5015AK](../../kit/microwave.md), deep glass bowl with lid, [scales](../../kit/scales.md), kettle, plate or tray under the bowl
-**Tested with:** farfalle rigate no. 66, wheat, 141 g dry (no cooking time on the packet)
+**Kit:** [Samsung MC28H5015AK](../../kit/microwave.md), deep glass bowl, [scales](../../kit/scales.md) with a separate weighing dish, kettle, plate under the bowl, fork
+**Tested with:** farfalle rigate no. 66, wholewheat (brown), 141 g dry. No cooking time on the packet.
 
-1. Weigh the dry pasta. About 140 g is a meal plus leftovers.
+1. Weigh the dry pasta in a separate dish, then tip it into the cooking bowl. About 140 g is a meal plus leftovers.
 2. Boil a full kettle.
-3. Put the pasta in the bowl, add a pinch of salt, and pour in boiling water until it is at least 3 cm above the pasta. Leave room above the water: it foams.
-4. Put the lid on **ajar**, not closed. A closed lid on boiling starch water foams over. Put a plate or tray under the bowl.
-5. Microwave at **900 W for 11 minutes**:
-   - At about 3–4 min, watch the first boil. If it foams up, stop, stir, and continue.
-   - At 5 min, stir. Check the pasta is still fully under water; top up from the kettle if not.
-   - At 9 min, bite a **knot** (the thick centre), not a wing. Stop when the knot is just firm.
-6. Drain straight away, add oil or butter, and eat. Pasta keeps cooking if it sits in the water.
+3. Pour boiling water over the pasta in a **deep** bowl until it is at least 3 cm above the pasta, with a pinch of salt. The pasta should fill a third of the bowl at most, so the foam has room.
+4. **No lid.** The water is already boiling, and 900 W keeps it there. Stand the bowl on a plate to catch spills.
+5. Microwave at **900 W, about 11 minutes** (wholewheat):
+   - At 3–4 min, watch for foam. If it rises, stop and stir.
+   - At 5 min, stir. Check the pasta is still under water; top up from the kettle if not.
+   - At 10 min, check the cook.
+6. **Forced stand.** When the power stops, the water keeps simmering, and a bowl of boiling water can't be lifted out safely. Leave the door shut until the simmering stops, then wait another minute. The pasta keeps cooking during the stand, so count it as cooking time.
+7. **Lift, don't drain.** With no colander, lift the pasta out with a fork into the weighing dish, letting each forkful drip.
+8. Add the fat (olive oil or butter) after cooking, while the pasta is hot, then season. There's no fat in the cook.
 
-**The pasta cooks in the water, not the steam.** It must stay fully immersed for the whole cook. The lid only holds in heat.
+**The pasta cooks in the water, not the steam.** It must stay fully immersed.
 
-**Known risk:** farfalle cooks unevenly. The wings soften before the knot is done, so judge by the knot.
+**Known risk:** farfalle cooks unevenly; the wings soften before the knot. Judge by the knot.
+
+**Next to test:** stop the power 2–3 min early and let the forced stand finish the cook.
 
 **Energy:** about 0.26 kWh estimated (11 min at 1400 W), plus the kettle.
 
