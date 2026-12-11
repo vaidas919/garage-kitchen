@@ -15,6 +15,10 @@
 7. **Lift, don't drain.** With no colander, lift the pasta out with a fork into the weighing dish, letting each forkful drip.
 8. Add the fat (olive oil or butter) after cooking, while the pasta is hot, then season. There's no fat in the cook.
 
+## Leftovers
+
+Cooked pasta dries out overnight. To reheat: pour over boiling water from the kettle, just enough to immerse it (about 500 ml), add a chicken stock cube, and microwave for about 1 minute. Tested 2026-12-11: perfect.
+
 **The pasta cooks in the water, not the steam.** It must stay fully immersed.
 
 **Known risk:** farfalle cooks unevenly; the wings soften before the knot. Judge by the knot.

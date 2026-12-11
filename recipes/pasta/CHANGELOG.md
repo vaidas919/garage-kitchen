@@ -1,5 +1,8 @@
 # Changelog — Pasta
 
+## Unreleased
+- Leftovers: dried out overnight. Fixed with about 500 ml boiling kettle water and a chicken stock cube, then about 1 min in the microwave. Result: perfect. See [runs/2026-12-11-pasta-leftovers-reheat.md](../../runs/2026-12-11-pasta-leftovers-reheat.md).
+
 ## v1.0 — 2026-12-10
 - First run: farfalle rigate no. 66, wholewheat, 141 g dry, microwave at 900 W for about 11 min, lid off, forced stand, lifted with a fork. See [runs/2026-12-10-pasta-farfalle-141g.md](../../runs/2026-12-10-pasta-farfalle-141g.md).
 - Result: **cooked, as good as it can get** on this kit.
