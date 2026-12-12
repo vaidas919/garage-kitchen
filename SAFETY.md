@@ -8,5 +8,11 @@
 - **Never run the microwave empty.**
 - **Unrated dishes:** plain ceramic with no metal rim or metallic glaze is usually fine. Test it by touching the dish at the first stir. Warm from the food is normal. If the dish itself is very hot while the food is still lukewarm, it's absorbing microwaves: stop and switch to a rated dish.
 
+## Dried red kidney beans
+- **Raw or undercooked red kidney beans are toxic.** They contain phytohaemagglutinin, which causes severe vomiting and stomach upset.
+- Soak them, discard the soaking water, then **boil hard for at least 10 minutes** in fresh water before simmering until soft.
+- Don't cook dried beans from raw in a microwave or at a low simmer only, because neither reliably gets hot enough.
+- Canned beans are already cooked and safe to heat in the microwave.
+
 ## Kitchen
 - Long steam runs fill the kitchen. Run the hood on low to medium, then switch it off once the lid is off.
