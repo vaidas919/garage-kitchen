@@ -1,4 +1,6 @@
-# Red kidney beans, dried — microwave runbook (under test)
+# Red kidney beans, dried — microwave runbook (NOT RECOMMENDED)
+
+> **Status:** the 2026-12-13 run concluded that boiling 1.4 kg in a glass bowl in the microwave is not safe enough to recommend (superheating, foam, no containment, lifting it out hot). Use a metal pan on the hob, or tins. Kept as a record of the run.
 
 **Kit:** [Samsung MC28H5015AK](../../kit/microwave.md), the [house bowl](../../kit/scales.md) (1015 g) with lid, scales, kettle, a timer, a cloth.
 **One vessel:** soak, drain, cook and store in the same bowl.
@@ -14,13 +16,13 @@ Beans in the bowl, cover well with cold water, lid on, fridge overnight. Don't s
 4. **Fill check:** contents no higher than half the bowl. Beans foam at the boil.
 
 ## 2. Set up
-Lid on but offset, leaving a gap for steam. Bowl in the centre of the turntable.
+Lid on normally (on the house bowl an offset lid falls shut; a loose glass lid vents at the rim). Bowl in the centre of the turntable. No stock cube yet: it foams and scorches at a hard boil. Add it in step 5.
 
 ## 3. Bring to the boil — 900 W
 Run 15 min. From about 10 min, watch through the door. You want a **rolling boil across the whole surface**, not a few bubbles at the edge. Not there at 15 min: add 3 min at a time.
 
-## 4. Toxin step — 900 W, 10 min of rolling boil
-1. Start a 10 min timer the moment the rolling boil is across the whole surface.
+## 4. Toxin step — 900 W, 10 min of rolling boil (15–20 min if the soak came in under 2×)
+1. Start a phone timer, not the microwave countdown, the moment the rolling boil is across the whole surface.
 2. Foam climbing towards the rim: open the door, let it drop, close, carry on. **Add the paused time back.**
 3. The surface goes still: **restart the full 10 min.**
 4. Log the start and end times.
