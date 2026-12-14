@@ -1,5 +1,9 @@
 # Safety
 
+## The first rule: attend every run
+- **Never leave a cook running unattended.** Stay with the microwave or hob for the whole run and watch it, every time.
+- **Don't trust the programme or the timer.** A factory programme or a countdown doesn't know your food. Look at it, and stop early if it's boiling over, catching, smells wrong or doesn't look right.
+
 ## Microwave
 - **Pops and bangs are normal.** Moisture under the skin turns to steam and bursts out. Halving cuts this down. Whole potatoes must be pricked several times with a fork, or they can split.
 - **Steam burns.** Water collects on the underside of the lid and is close to boiling. Lift the lid from the far side, away from you, and let the water run back into the bowl first.
