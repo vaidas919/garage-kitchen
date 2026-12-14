@@ -10,6 +10,7 @@
 - **Pops and bangs are normal.** Moisture under the skin turns to steam and bursts out. Halving cuts this down. Whole potatoes must be pricked several times with a fork, or they can split.
 - **Steam burns.** Water collects on the underside of the lid and is close to boiling. Lift the lid from the far side, away from you, and let the water run back into the bowl first.
 - **The bowl and lid get too hot to handle.** Pause for 5 minutes with the door shut before opening, then use oven gloves. Put the bowl down on a board, not on a cold wet surface.
+- **Glass holds heat.** A heavy glass bowl (the house bowl is 1015 g) stays too hot to touch long after the food stops cooking. Stir and test in place through the open door rather than lifting it. When you must lift it, use a dry, folded tea towel or silicone grips, never a damp towel: steam goes straight through wet fabric and burns.
 - **Nothing metal goes in:** no foil, cutlery or metal-trimmed bowls.
 - **Never run the microwave empty.**
 - **Unrated dishes:** plain ceramic with no metal rim or metallic glaze is usually fine. Test it by touching the dish at the first stir. Warm from the food is normal. If the dish itself is very hot while the food is still lukewarm, it's absorbing microwaves: stop and switch to a rated dish.
