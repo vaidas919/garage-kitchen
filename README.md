@@ -11,6 +11,7 @@ This isn't a recipe collection. It's about eating enough, not wasting energy or 
 - **Real portions.** A batch is a meal plus leftovers, weighed after trimming. Factory programmes are sized for side dishes, so we work around them.
 - **Normal kit.** No buying a bigger microwave to fix a recipe.
 - **Cook once, reheat later.** Reheating a cooked portion takes minutes, against a whole new cook.
+- **Time to table.** Written for someone cooking after a working day. Every run is judged on how long it takes from starting to cook until you can actually eat, including cooling and handling time, not just the cooking time.
 
 ## The workshop
 
