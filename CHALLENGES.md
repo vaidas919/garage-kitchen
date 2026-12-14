@@ -23,5 +23,13 @@ Taste isn't random. There's a broadly accepted median, and the outliers usually 
 - Each run records **cooked** (fork test), **defects** (dry, raw, mushy and so on, each a bug to fix) and **taste** (judged against the median, with context for any outlier).
 - The first release was cooked correctly but dry. That's a defect, not a matter of taste.
 
+## The microwave in real life
+Microwave cooking looks quick on paper. In a real kitchen, a glass bowl inside a 28 L box adds friction that the programme times don't show:
+- **Getting it out is awkward.** The bowl is heavy, too hot to touch, and boxed in by the cavity.
+- **The lid drips.** Lifting it lets condensation run off wherever it tips. Leaving it inside the cavity to avoid that just moves the mess into the oven.
+- **Heat-up and cool-down add time.** The glass holds heat long after cooking stops, which pushes back time to table.
+- **No pouring off.** You can't tip the water out the way you can from a metal pan with a handle.
+- Being weighed against the hob for grains and pulses: a pan with a handle can be drained, served straight from, and doesn't need to cool before you can hold it.
+
 ## Energy isn't metered yet
 The kWh figures are estimates from rated draw and time. A plug-in energy meter would make them real.
