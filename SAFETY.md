@@ -1,5 +1,7 @@
 # Safety
 
+**Safety first.** Everything in this repo puts the safety of whoever reads it or cooks from it first. Known hazards are stated up front, with sources. When a safe method and a convenient one disagree, the safe one wins.
+
 ## The first rule: attend every run
 - **Never leave a cook running unattended.** Stay with the microwave or hob for the whole run and watch it, every time.
 - **Don't trust the programme or the timer.** A factory programme or a countdown doesn't know your food. Look at it, and stop early if it's boiling over, catching, smells wrong or doesn't look right.
@@ -20,3 +22,7 @@
 
 ## Kitchen
 - Long steam runs fill the kitchen. Run the hood on low to medium, then switch it off once the lid is off.
+
+## Rice
+- **Cooked rice:** cool leftovers quickly, get them into the fridge within about an hour, and reheat only once.
+- **Inorganic arsenic:** rice takes up more of it than other cereals, and it matters for regular eating over years, not one meal. The University of Sheffield's "parboil and absorb" method removed 54% from brown rice and 73% from white while keeping minerals such as zinc: 5 minutes in already-boiling water, drain, fresh water, then cook gently until absorbed ([Menon et al., 2021](https://doi.org/10.1016/j.scitotenv.2020.143341)).
