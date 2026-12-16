@@ -1,6 +1,6 @@
 # Run: chicken, carrot and cabbage stew (2026-12-16)
 
-Kit: Samsung MC28H5015AK, glass house bowl with lid (1015 g), scales, smart plug. No rack, no accessories.
+Kit: Samsung MC28H5015AK, glass house bowl with lid (1015 g), scales, Ledvance smart plug. No rack, no accessories.
 
 ## Stage 1: chicken breast
 - Programme: Healthy Cooking 3-1 (Chicken Breasts)
