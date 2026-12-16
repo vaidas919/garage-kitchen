@@ -13,5 +13,16 @@ Kit: Samsung MC28H5015AK, glass house bowl with lid (1015 g), scales, Ledvance s
 - Carrots: TBC, cabbage: TBC, water ~120 ml, stock cube
 - Plug kWh: TBC
 
+## Energy (whole run, both stages)
+- Plug 14:59 total 54.86 kWh, 16:28 total 55.26 kWh: microwave used 0.40 kWh (measured, Ledvance)
+- Kettle: about 0.5 L, not measured, roughly 0.06 kWh (estimate)
+- Cost: about 11p at 26.32p/kWh (Dec 2026), 13p at 32.69p/kWh (Jan 2027), microwave only
+
+## What happened
+- Healthy Cooking 3-1 on 492 g chicken (400–450 g setting): stopped after about 4 min, popping and bangs from trapped steam and fat
+- Finished at 450 W; carrots and kettle water added; Auto Cook 2-1 also popped, back to 450 W
+- Cabbage plus 500 ml boiling water, 450 W for 11 min, then 8 more min
+- Handling: domed glass lid with no grip, about 3 cm clearance each side of a 26 cm bowl; lifting out to add ingredients is the main friction
+
 ## Result
-TBC
+Cooked; full write-up pending
