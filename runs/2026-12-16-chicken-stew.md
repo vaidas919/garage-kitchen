@@ -15,7 +15,7 @@ Kit: Samsung MC28H5015AK, glass house bowl with lid (1015 g), scales, Ledvance s
 
 ## Energy (whole run, both stages)
 - Plug 14:59 total 54.86 kWh, 16:28 total 55.26 kWh: microwave used 0.40 kWh (measured, Ledvance)
-- Kettle: about 0.5 L, not measured, roughly 0.06 kWh (estimate)
+- Kettle NOT on the plug: two boils (carrot stage, then 500 ml for the cabbage), roughly 0.1 kWh in total (estimate). All in: about 0.5 kWh
 - Cost: about 11p at 26.32p/kWh (Dec 2026), 13p at 32.69p/kWh (Jan 2027), microwave only
 
 ## What happened
