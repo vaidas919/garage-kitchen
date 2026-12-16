@@ -25,4 +25,10 @@ Kit: Samsung MC28H5015AK, glass house bowl with lid (1015 g), scales, Ledvance s
 - Handling: domed glass lid with no grip, about 3 cm clearance each side of a 26 cm bowl; lifting out to add ingredients is the main friction
 
 ## Result
-Cooked. Too hot to eat straight away (stand time needed); flat taste, no salt or stock cube went in. Next run: season, and salt at the end to taste. Full write-up pending
+Cooked through. It ended up as a soup rather than a stew: water was added for food safety at the chicken stage and again for the cabbage.
+- Too hot to eat straight away: stand time needed before serving
+- Flat taste: no salt or stock cube went in. Seasoning added after cooking doesn't soak in, so some has to go in early (see SEASONING.md)
+
+## Next run
+- For a stew rather than a soup: about 150 ml water in total, lid on; steam does the cooking in a closed bowl
+- Season at the start, adjust at the end
