@@ -25,4 +25,4 @@ Kit: Samsung MC28H5015AK, glass house bowl with lid (1015 g), scales, Ledvance s
 - Handling: domed glass lid with no grip, about 3 cm clearance each side of a 26 cm bowl; lifting out to add ingredients is the main friction
 
 ## Result
-Cooked; full write-up pending
+Cooked. Too hot to eat straight away (stand time needed); flat taste, no salt or stock cube went in. Next run: season, and salt at the end to taste. Full write-up pending
